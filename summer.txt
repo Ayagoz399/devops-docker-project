@@ -1,0 +1,6 @@
+summer
+autum
+spring
+fall
+winter
+
